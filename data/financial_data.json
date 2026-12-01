@@ -5,7 +5,7 @@
     "stock_code": "007720",
     "corp_code": "00104810"
   },
-  "generated_at": "2026-11-01",
+  "generated_at": "2026-12-01",
   "coverage": {
     "structured_from": 2015,
     "requested_from": 2010,
@@ -2023,6 +2023,39 @@
         "asset_turnover": 0.48767590064093924
       },
       "rcept_no": "20260515001953",
+      "currency": "KRW",
+      "fs_div": null
+    },
+    {
+      "year": 2026,
+      "period": "q3",
+      "report_code": "11014",
+      "metrics": {
+        "revenue": 118345303920.0,
+        "cogs": 94092884695.0,
+        "gross_profit": 24252419225.0,
+        "operating_income": -2335370292.0,
+        "net_income": -1855881494.0,
+        "assets": 67178028112.0,
+        "liabilities": 24504295700.0,
+        "equity": 42673732412.0,
+        "current_assets": null,
+        "current_liabilities": 5421826637.0,
+        "cash": 7870178319.0,
+        "receivables": 12226356139.0,
+        "inventory": 8714787908.0,
+        "borrowings": null,
+        "operating_cash_flow": null,
+        "capex": null,
+        "operating_margin": -0.019733527352962667,
+        "net_margin": -0.015681919201919102,
+        "roe": -0.04349002042010555,
+        "roa": -0.027626316909836243,
+        "debt_ratio": 0.5742243369625973,
+        "current_ratio": null,
+        "asset_turnover": 1.7616668313439228
+      },
+      "rcept_no": "20261116001811",
       "currency": "KRW",
       "fs_div": null
     }
